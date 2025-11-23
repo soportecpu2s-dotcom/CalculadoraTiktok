@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora TikTok Shop — AstroLuz & Copilot</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Calculadora TikTok Shop</h1>
+
+        <div class="input-grid">
+            <div class="input-group">
+                <label for="costoProducto">Costo del producto ($)</label>
+                <input type="number" id="costoProducto" placeholder="0.00">
+            </div>
+
+            <div class="input-group">
+                <label for="costoEmbalaje">Costo de embalaje ($)</label>
+                <input type="number" id="costoEmbalaje" placeholder="0.00">
+            </div>
+
+            <div class="input-group">
+                <label for="precioVenta">Precio de venta ($)</label>
+                <input type="number" id="precioVenta" placeholder="0.00">
+            </div>
+
+            <div class="input-group">
+                <label for="comisionVenta">Comisión por venta (%)</label>
+                <input type="number" id="comisionVenta" value="11">
+            </div>
+
+            <div class="input-group">
+                <label for="iva">IVA sobre comisión (%)</label>
+                <input type="number" id="iva" value="16">
+            </div>
+
+            <div class="input-group">
+                <label for="isr">ISR sobre comisión (%)</label>
+                <input type="number" id="isr" value="10">
+            </div>
+
+            <div class="input-group">
+                <label for="comisionServicio">Comisión fija TikTok ($)</label>
+                <input type="number" id="comisionServicio" value="18">
+            </div>
+
+            <div class="input-group">
+                <label for="envio">Tarifa de envío ($)</label>
+                <select id="envio">
+                    <option value="59">59 (0–3 kg)</option>
+                    <option value="69">69 (3–5 kg)</option>
+                    <option value="109">109 (5–10 kg)</option>
+                    <option value="139">139 (10–15 kg)</option>
+                    <option value="169">169 (15–20 kg)</option>
+                    <option value="239">239 (20–30 kg)</option>
+                    <option value="153.54">153.54 (DHL Express)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="descuentoCampaña">Descuento por campaña (%)</label>
+                <input type="number" id="descuentoCampaña" value="10">
+            </div>
+
+            <div class="input-group checkbox-group">
+                <input type="checkbox" id="envioCubierto">
+                <label for="envioCubierto">Envío cubierto por TikTok</label>
+            </div>
+        </div>
+
+        <button id="btnCalcular">Calcular Ganancias</button>
+
+        <div id="resultados"></div>
+        <div id="desglose"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
